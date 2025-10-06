@@ -39,7 +39,7 @@ TIP: 您可以通过生命周期规划或Digital Advisor访问此功能。
 
 
 .步骤
-. link:../get-started/capacity-login.html["登录NetApp控制台"] 。
+. link:../get-started/capacity-login.html["登录NetApp Console"] 。
 . 选择*技术更新*。
 +
 image:tech-refresh.png["技术更新页面显示技术更新候选"]
@@ -92,7 +92,7 @@ image:tech-refresh-view-recommendations2.png["查看刷新评估建议页面"]
 您可能需要查看已经进行的技术更新评估并再次查看建议。
 
 .步骤
-. 从NetApp控制台左侧导航中，选择 *治理* > *生命周期规划* > *技术更新*。
+. 从NetApp Console左侧导航中，选择 *治理* > *生命周期规划* > *技术更新*。
 . 选择“*技术更新候选人*”选项卡，其中列出了您进行过技术更新评估的所有系统。然后，从该系统行上的“操作”菜单中，选择查看该系统的评估和建议。
 . 在评估刷新选项页面中，选择*查看建议*。
 . 查看刷新建议。
@@ -110,7 +110,7 @@ image:tech-refresh-view-recommendations2.png["查看刷新评估建议页面"]
 您可以从模拟中包含或排除特定的工作负载。如果工作负载未出现在现有工作负载列表中，您也可以添加它。
 
 .步骤
-. 从NetApp控制台左侧导航中，选择 *治理* > *生命周期规划* > *技术更新*。
+. 从NetApp Console左侧导航中，选择 *治理* > *生命周期规划* > *技术更新*。
 +
 image:tech-refresh-list2.png["技术更新页面显示“技术更新候选”选项卡"]
 
@@ -126,7 +126,7 @@ image:tech-refresh-simulation-requirements3.png["模拟工作负载页面显示�
 
 . 在模拟工作负载 > 工作负载要求页面中，执行以下操作：
 +
-.. 要添加列表中尚未存在的工作负载，请选择“添加工作负载”。有关详细信息，请参阅<<添加工作负载>> 。
+.. 要添加列表中尚未包含的工作负载，请选择“添加工作负载”。有关详细信息，请参阅<<添加工作负载>> 。
 .. *IOPS*：可选地，更改新硬件所需的 IOP。
 .. *容量（TiB）*：（可选）更改新硬件所需的容量。
 
@@ -166,7 +166,7 @@ TIP: 最佳建议以“最佳”标记表示。
 您可以将尚未列出的工作负载添加到工作负载模拟中。
 
 .步骤
-. link:../get-started/capacity-login.html["登录NetApp控制台"] 。
+. link:../get-started/capacity-login.html["登录NetApp Console"] 。
 . 选择*技术更新*。
 +
 image:tech-refresh-list2.png["技术更新页面显示“技术更新候选”选项卡"]

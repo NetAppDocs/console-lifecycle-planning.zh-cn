@@ -16,15 +16,15 @@ summary: NetApp生命周期规划可识别当前或预测容量较低的集群�
 
 
 
-== NetApp控制台
+== NetApp Console
 
-可通过NetApp控制台访问生命周期规划。
+可以通过NetApp Console访问生命周期规划。
 
-NetApp控制台提供企业级跨本地和云环境的NetApp存储和数据服务的集中管理。需要控制台才能访问和使用NetApp数据服务。作为管理界面，它使您能够从一个界面管理许多存储资源。控制台管理员可以控制企业内所有系统的存储和服务的访问。
+NetApp Console提供企业级跨本地和云环境的NetApp存储和数据服务的集中管理。需要控制台才能访问和使用NetApp数据服务。作为管理界面，它使您能够从一个界面管理许多存储资源。控制台管理员可以控制企业内所有系统的存储和服务的访问。
 
-您不需要许可证或订阅即可开始使用NetApp控制台，并且只有当您需要在云中部署控制台代理以确保与存储系统或NetApp数据服务的连接时才需要付费。但是，一些可从控制台访问的NetApp数据服务是需要许可或基于订阅的。
+您不需要许可证或订阅即可开始使用NetApp Console，并且只有当您需要在云中部署控制台代理以确保与存储系统或NetApp数据服务的连接时才需要付费。但是，一些可从控制台访问的NetApp数据服务是需要许可或基于订阅的。
 
-详细了解 https://docs.netapp.com/us-en/bluexp-setup-admin/concept-overview.html["NetApp控制台"]。
+详细了解 https://docs.netapp.com/us-en/bluexp-setup-admin/concept-overview.html["NetApp Console"]。
 
 
 
@@ -61,4 +61,4 @@ NetApp不会向您收取使用生命周期规划的费用。
 
 == 使用权
 
-您可以通过NetApp控制台（*存储* > *生命周期规划*）或通过Active IQ Digital Advisor （也称为Digital Advisor）（*仪表板* > *规划小部件* > *技术更新*）访问此功能。
+您可以通过NetApp Console（*存储* > *生命周期规划*）或通过Active IQ Digital Advisor （也称为Digital Advisor）（*仪表板* > *规划小部件* > *技术更新*）访问此功能。

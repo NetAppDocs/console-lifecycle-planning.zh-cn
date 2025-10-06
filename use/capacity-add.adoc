@@ -19,7 +19,7 @@ summary: 生命周期规划根据预测的数据增长为AFF系统提供建议�
 您可以轻松地将建议作为报价请求或替代方案请求提交给NetApp销售团队。
 
 .步骤
-. link:../get-started/capacity-login.html["登录NetApp控制台"] 。
+. link:../get-started/capacity-login.html["登录NetApp Console"] 。
 . 选择*容量规划*。
 . 为资产选择*评估存储选项*。
 . 选择*添加容量*。

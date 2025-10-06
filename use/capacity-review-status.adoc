@@ -22,7 +22,7 @@ summary: '如果您的集群当前低于或预测低于 70% 容量的阈值，�
 
 
 .步骤
-. link:../get-started/capacity-login.html["登录NetApp控制台"] 。
+. link:../get-started/capacity-login.html["登录NetApp Console"] 。
 . 从左侧导航中选择*容量*。
 +
 image:capacity-page.png["显示系统列表的容量页面"]

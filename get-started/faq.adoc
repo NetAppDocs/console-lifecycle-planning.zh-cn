@@ -20,7 +20,7 @@ summary: 如果您只是想快速找到问题的答案，此常见问题解答�
 
 *生命周期规划 URL 是什么？*
 
-对于 URL，在浏览器中输入： https://console.netapp.com/["https://console.netapp.com/"^]访问NetApp控制台。
+对于 URL，在浏览器中输入： https://console.netapp.com/["https://console.netapp.com/"^]访问NetApp Console。
 
 
 
