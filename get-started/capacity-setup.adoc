@@ -1,0 +1,40 @@
+---
+sidebar: sidebar 
+permalink: get-started/capacity-setup.html 
+keywords: bluexp, lifecycle planning remediate, lifecycle planning, capacity planning, set reminders for capacity,lifecycle planning 
+summary: 要使用生命周期规划，请执行几个步骤进行设置。 
+---
+= 设置生命周期规划
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/get-started/
+
+
+[role="lead"]
+要使用生命周期规划，请执行几个步骤进行设置。
+
+* 审查link:../get-started/prerequisites.html["前提条件"]以确保您的系统已准备就绪。
+* 在NetApp控制台中创建控制台代理。
+* 在控制台中发现集群。
+
+
+您可以直接在控制台中创建控制台代理，并在以后以BlueXP economic efficiency使用该代理。或者，您可以在容量修复过程的中间创建控制台代理。
+
+同样，您可以使用控制台或在容量修复过程中提前发现集群。
+
+
+
+== 在NetApp控制台中创建控制台代理
+
+NetApp控制台代理包含NetApp ONTAP机器的凭据。
+
+要在使用服务之前在控制台中创建控制台代理，请参阅描述 https://docs.netapp.com/us-en/bluexp-setup-admin/concept-connectors.html["如何创建NetApp控制台代理"^]。
+
+
+
+== 在NetApp控制台中发现集群
+
+设置的一部分涉及识别控制台内的集群名称、IP、用户名和密码。
+
+有关使用生命周期规划之前的说明，请参阅 https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["发现本地ONTAP集群"^]。

@@ -1,0 +1,16 @@
+---
+section: get-started
+title: 开始使用
+entries:
+- title: 了解生命周期规划
+  url: "/get-started/intro.html"
+- title: 前提条件
+  url: "/get-started/prerequisites.html"
+- title: 快速启动
+  url: "/get-started/quick-start.html"
+- title: 设置生命周期规划
+  url: "/get-started/capacity-setup.html"
+- title: 访问生命周期规划
+  url: "/get-started/capacity-login.html"
+- title: 常见问题解答
+  url: "/get-started/faq.html"

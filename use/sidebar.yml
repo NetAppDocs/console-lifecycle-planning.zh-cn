@@ -1,0 +1,12 @@
+---
+section: use
+title: 使用NetApp生命周期规划
+entries:
+- title: 审查并修复容量问题
+  url: "/use/capacity-remediate-overview.html"
+- title: 审查产能状况
+  url: "/use/capacity-review-status.html"
+- title: 将冷数据分层到云存储
+  url: "/use/capacity-tier-data.html"
+- title: 设置提醒以再次检查
+  url: "/use/capacity-reminders.html"

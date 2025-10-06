@@ -1,0 +1,26 @@
+---
+sidebar: sidebar 
+permalink: use/capacity-reminders.html 
+keywords: bluexp, lifecycle planning remediate, lifecycle planning, capacity planning, set reminders for capacity, economic efficiency, capacity, tier cold, cold data 
+summary: 您无需添加容量或分层冷数据，而是可以选择此时不采取任何操作，并为自己设置提醒，以便在 30、60 或 90 天后再次检查。 
+---
+= 设置提醒以在生命周期规划中再次检查
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/use/
+
+
+[role="lead"]
+在生命周期规划中，您可以选择此时不采取任何行动，并为自己设置提醒，以便在 30、60 或 90 天后再次检查，而不是添加容量或分层冷数据。
+
+.步骤
+. link:../get-started/capacity-login.html["登录NetApp控制台"] 。
+. 为资产选择*评估存储选项*。
+. 选择*无需采取任何行动*。
+. 选择何时再次收到有关潜在容量不足问题的通知：30、60 或 90 天。
+. 选择*保存*。
+
+
+.结果
+这段时间过去后，该风险会再次出现在风险列表中。

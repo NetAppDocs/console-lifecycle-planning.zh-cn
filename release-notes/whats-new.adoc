@@ -1,0 +1,89 @@
+---
+sidebar: sidebar 
+permalink: release-notes/whats-new.html 
+keywords: economic efficiency faq, bluexp, lifecycle planning frequently asked questions 
+summary: NetApp生命周期规划服务可识别当前或预测容量较低的集群，并为您提供有关数据分层或额外容量（针对AFF系统）的建议。该服务还为即将报废的系统提供技术更新建议。 
+---
+= 生命周期规划中的新增功能
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+了解生命周期规划中的新内容。
+
+
+
+== 2025年10月6日
+
+
+
+=== BlueXP economic efficiency现在是生命周期规划
+
+BlueXP economic efficiency已更名为生命周期规划。
+
+您可以通过选择“NetApp控制台”左侧导航栏中的“存储”>“生命周期规划”来访问它。
+
+
+
+=== BlueXP现在是NetApp控制台
+
+NetApp控制台建立在增强和重组的BlueXP基础之上，可在企业级内部和云环境中集中管理NetApp存储和NetApp数据服务，提供实时洞察、更快的工作流程和简化的管理，并且高度安全且合规。
+
+有关更改的详细信息，请参阅link:https://docs.netapp.com/us-en/bluexp-relnotes/index.html["NetApp控制台发行说明"]。
+
+
+
+== 2024年5月15日
+
+
+
+=== 已禁用的功能
+
+一些BlueXP economic efficiency功能已被暂时禁用：
+
+* 技术更新
+* 添加容量
+
+
+
+
+== 2024年3月14日
+
+
+
+=== 技术更新选项
+
+如果您已有现有资产并想确定某项技术是否需要更新，则可以使用BlueXP经济效率技术更新选项。您可以查看当前工作负载的简短评估并获得建议，或者如果您在过去 90 天内将AutoSupport日志发送给NetApp ，该服务现在可以提供工作负载模拟，以查看工作负载在新硬件上的表现。
+
+您还可以添加工作负载并从模拟中排除现有工作负载。
+
+以前，您只能对您的资产进行评估并确定是否建议进行技术更新。
+
+该功能现在是左侧导航中技术更新选项的一部分。
+
+详细了解 https://docs.netapp.com/us-en/bluexp-economic-efficiency/use/tech-refresh.html["评估技术更新"]。
+
+
+
+== 2023年11月8日
+
+
+
+=== 技术更新
+
+此版本的BlueXP economic efficiency包含一个新选项，用于评估您的资产并确定是否建议进行技术更新。  BlueXP economic efficiency包括左侧导航中的一个新的技术刷新选项、您可以评估当前工作量和资产的新页面以及向您提供建议的报告。
+
+
+
+== 2023年4月2日
+
+
+
+=== 引入BlueXP economic efficiency
+
+新的BlueXP economic efficiency可识别当前或预测容量较低的存储资产，并为内部AFF系统提供数据分层或额外容量的建议。
+
+link:https://docs.netapp.com/us-en/bluexp-economic-efficiency/get-started/intro.html["了解有关NetApp经济效率的更多信息"] 。

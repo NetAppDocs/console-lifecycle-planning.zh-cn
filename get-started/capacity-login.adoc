@@ -1,0 +1,29 @@
+---
+sidebar: sidebar 
+permalink: get-started/capacity-login.html 
+keywords: bluexp login, capacity planning log in, economic efficiency,lifecycle planning 
+summary: 通过访问NetApp控制台开始生命周期规划。 
+---
+= 访问生命周期规划
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/get-started/
+
+
+[role="lead"]
+您可以使用NetApp控制台访问生命周期规划。
+
+要登录控制台，您可以使用NetApp支持站点凭据。 https://docs.netapp.com/us-en/bluexp-setup-admin/task-logging-in.html["了解有关登录的更多信息"^] 。
+
+
+TIP: 您可以通过NetApp控制台（*存储* > *生命周期规划*）或通过Digital Advisor （*仪表板* > *规划小部件* > *技术更新*）访问此功能。
+
+.步骤
+. 打开网络浏览器并转到 https://console.netapp.com/["NetApp控制台"^]。
++
+出现控制台登录页面。
+
+. 登录控制台。
+. 从控制台左侧导航中，选择*存储*>*生命周期规划*。
+

@@ -1,0 +1,42 @@
+---
+sidebar: sidebar 
+permalink: use/capacity-review-status.html 
+keywords: lifecycle planning remediate, lifecycle planning, capacity planning, forecast, capacity, storage, economic efficiency 
+summary: '如果您的集群当前低于或预测低于 70% 容量的阈值，生命周期规划会将其识别为低容量资源并向您发出警报。' 
+---
+= 审查生命周期规划中的产能状态
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/use/
+
+
+[role="lead"]
+如果您环境中的存储资产当前低于或预计低于 90% 容量的阈值，生命周期规划会将其识别为低容量资源并向您发出警报。此外，生命周期规划还提供有关是否应该分层数据的建议。
+
+您可以查看以下类型的数据来帮助解决容量问题。
+
+* 平台
+* 资产所在国家
+* 每月当前和预测的产能
+
+
+.步骤
+. link:../get-started/capacity-login.html["登录NetApp控制台"] 。
+. 从左侧导航中选择*容量*。
++
+image:capacity-page.png["显示系统列表的容量页面"]
+
+. 从容量页面中选择一个系统。
++
+image:capacity-evaluate-storage-capacity.png["生命周期规划中的容量页面"]
+
+. 为资产选择*评估存储选项*。
+. 选择以下选项之一：
++
+** *最佳实践*：点击链接继续查看最佳实践。
+** *层冷数据*：继续link:../use/capacity-tier-data.html["将冷数据分层到云存储并释放存储空间"]。
+** *无需采取任何行动*：继续link:../use/capacity-reminders.html["选择不采取任何行动并设置提醒以再次检查"]。
+
+
+

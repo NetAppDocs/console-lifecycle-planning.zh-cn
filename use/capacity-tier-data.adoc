@@ -1,0 +1,52 @@
+---
+sidebar: sidebar 
+permalink: use/capacity-tier-data.html 
+keywords: economic efficiency remediate, economic efficiency, capacity planning, add capacity, lifecycle planning 
+summary: 生命周期规划根据预测的数据增长提供建议。您可以接受预测或输入您自己的预测。基于此，该服务提出满足预计容量增长且最适合资产配置的建议。其中一项建议可能是将冷数据分层到云存储以释放容量。此建议启动了与另一款产品NetApp Cloud Tiering 的连接。 
+---
+= 将冷数据分层到云存储并释放生命周期规划确定的存储空间
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/use/
+
+
+[role="lead"]
+生命周期规划根据预测的数据增长提供建议。您可以接受预测或输入您自己的预测。基于此，生命周期规划提出了满足预计容量增长和最适合存储资产配置的建议。其中一项建议可能是将冷数据分层到云存储以释放容量。此建议启动了与另一款产品NetApp Cloud Tiering 的连接。
+
+从那里，您可以对数据进行分层并轻松返回生命周期规划以对其他系统采取行动。
+
+云分层过程包括以下过程：
+
+* 部署控制台代理
+* 发现集群
+* 设置云分层
+
+
+.步骤
+. link:../get-started/capacity-login.html["登录NetApp控制台"] 。
+. 为资产选择*评估存储选项*。
+. 选择*Tier Cold Data*。
+. 接下来的步骤取决于您是否已经部署了控制台代理以及是否已经发现集群：
++
+** 如果需要部署控制台代理，请参阅NetApp控制台文档，其中介绍了 https://docs.netapp.com/us-en/bluexp-setup-admin/concept-connectors.html["如何创建控制台代理"^]。否则，如果您已经部署了控制台代理，则不会出现部署代理的选项。
+** 如果服务需要发现集群，请参考 https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["发现本地ONTAP集群"^]。否则，如果集群已被发现，则不会出现发现集群的选项。
++
+生命周期规划启动与另一款产品NetApp Cloud Tiering 的连接。
+
++
+image:capacity-tier-cold-data.png["容量页面显示对冷数据进行分层的选项"]
+
+
+
+. 选择*部署代理*。
+. 选择一个云提供商，然后选择*继续*。
+. 选择*继续*或*跳至部署*。
++
+部署控制台代理后， NetApp Cloud Tiering 会发现集群（如果尚未发现）。
+
+. 发现集群后，设置分层。
++
+有关分层的详细信息，请参阅 https://docs.netapp.com/us-en/bluexp-tiering/index.html["NetApp Cloud Tiering 文档"^]。
+
+

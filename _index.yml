@@ -1,0 +1,42 @@
+---
+indexpage:
+  title: 生命周期规划文档
+  summary: 生命周期规划可识别当前或预测容量较低的集群，并为您提供有关数据分层的建议。
+  keywords: technology refresh, tech refresh, AFF, capacity, economic efficiency,
+    bluexp, data tier, hardware end of life, lifecycle planning
+  lead: 生命周期规划可识别当前或预测容量较低的集群，并为您提供有关数据分层的建议。
+  tiles:
+  - title: 开始使用
+    links:
+    - title: 了解生命周期规划
+      url: "/get-started/intro.html"
+    - title: 生命周期规划中的新增功能
+      url: "/release-notes/whats-new.html"
+    - title: 快速启动
+      url: "/get-started/quick-start.html"
+    - title: 前提条件
+      url: "/get-started/prerequisites.html"
+    - title: 登录生命周期规划
+      url: "/get-started/capacity-login.html"
+    - title: 常见问题解答
+      url: "/get-started/faq.html"
+  - title: 使用生命周期规划
+    links:
+    - title: 审查并修复容量问题
+      url: "/use/capacity-remediate-overview.html"
+    - title: 审查产能状况
+      url: "/use/capacity-review-status.html"
+    - title: 添加容量
+      url: "/use/capacity-add.html"
+    - title: 将冷数据分层到云存储
+      url: "/use/capacity-tier-data.html"
+    - title: 设置提醒以再次检查
+      url: "/use/capacity-reminders.html"
+  - title: 博客和社区
+    links:
+    - title: NetApp控制台
+      url: https://www.netapp.com/console
+    - title: NetApp数据服务
+      url: https://www.netapp.com/data-services/
+    - title: NetApp 社区
+      url: https://community.netapp.com

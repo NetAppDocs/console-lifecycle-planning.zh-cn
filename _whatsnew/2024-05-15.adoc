@@ -1,0 +1,13 @@
+= 已禁用的功能
+:allow-uri-read: 
+
+
+
+
+=== 已禁用的功能
+
+一些BlueXP economic efficiency功能已被暂时禁用：
+
+* 技术更新
+* 添加容量
+

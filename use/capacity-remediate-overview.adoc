@@ -1,0 +1,22 @@
+---
+sidebar: sidebar 
+permalink: use/capacity-remediate-overview.html 
+keywords: lifecycle planning remediate, lifecycle planning, capacity planning, economic efficiency,bluexp 
+summary: NetApp生命周期规划容量规划使用 AI 来预测数据增长以帮助规划过程。 
+---
+= 审查并修复生命周期规划发现的容量问题
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/use/
+
+
+[role="lead"]
+容量规划涉及识别环境中当前和预测的低容量区域。生命周期规划使用人工智能来预测数据增长以帮助规划过程。生命周期规划可识别您环境中的那些低容量区域。
+
+使用生命周期规划，您可以实现以下目标：
+
+* link:../use/capacity-review-status.html["审查产能状况"]
+* link:../use/capacity-tier-data.html["将冷数据分层到云存储并释放存储空间"]
+* link:../use/capacity-reminders.html["选择不采取任何行动并设置提醒以再次检查"]
+

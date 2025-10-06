@@ -1,0 +1,24 @@
+---
+sidebar: sidebar 
+permalink: get-started/prerequisites.html 
+keywords: what are NetApp lifecycle planning requirements, lifecycle planning prerequisites 
+summary: 通过验证对您的环境、网络访问、登录和 Web 浏览器的支持来开始NetApp生命周期规划。 
+---
+= 生命周期规划先决条件
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/get-started/
+
+
+[role="lead"]
+通过验证操作环境、登录和网络访问的准备情况开始生命周期规划。要使用生命周期规划，您应该确保您的环境满足所有要求。
+
+* 您的环境必须满足所有NetApp控制台要求，包括从 Web 浏览器登录和网络访问。
++
+请参阅 https://docs.netapp.com/us-en/bluexp-setup-admin/task-quick-start-standard-mode.html["NetApp控制台快速入门"^]和 https://docs.netapp.com/us-en/bluexp-setup-admin/reference-networking-saas-console.html["NetApp控制台网络信息"^]。
+
+* 您需要拥有集群的访问凭证。
+* 虽然这不是必需的，但如果NetApp控制台代理已到位并启用，并且发现了ONTAP系统，则会很有帮助。如果没有，该服务将引导您完成这些过程。
+* 如果您计划将冷数据分层到云存储，请确保集群符合许可证的要求。
+
