@@ -4,7 +4,7 @@ permalink: use/capacity-add.html
 keywords: economic efficiency remediate, lifecycle planning, capacity planning, add capacity 
 summary: 生命周期规划根据预测的数据增长为AFF系统提供建议。您可以接受预测或输入您自己的预测。基于此，生命周期规划提出了满足容量增长预测且最适合资产配置的建议。 
 ---
-= 添加容量
+= 通过生命周期规划进行存储扩展
 :hardbreaks:
 :allow-uri-read: 
 :icons: font
@@ -14,7 +14,7 @@ summary: 生命周期规划根据预测的数据增长为AFF系统提供建议�
 [role="lead"]
 生命周期规划根据预测的数据增长为AFF系统提供建议。您可以接受预测或输入您自己的预测。基于此，生命周期规划提出了满足容量增长预测且最适合资产配置的建议。
 
-其中一项建议可能是通过在现有序列号中添加货架来增加容量。
+其中一项建议可能是通过向现有序列号添加磁盘架来扩展存储。
 
 您可以轻松地将建议作为报价请求或替代方案请求提交给NetApp销售团队。
 
@@ -22,7 +22,7 @@ summary: 生命周期规划根据预测的数据增长为AFF系统提供建议�
 . link:../get-started/capacity-login.html["登录NetApp Console"] 。
 . 选择*容量规划*。
 . 为资产选择*评估存储选项*。
-. 选择*添加容量*。
+. 选择 *Storage Expansion*（以前为 Add Capacity）。
 +
 资产的数据出现。
 

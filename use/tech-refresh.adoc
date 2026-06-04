@@ -1,10 +1,10 @@
 ---
 sidebar: sidebar 
 permalink: use/tech-refresh.html 
-keywords: lifecycle planning, tech refresh, technology update, hardware assessment 
-summary: 如果您已有现有资产并希望进行评估以确定是否建议进行技术更新，则可以使用生命周期规划技术更新选项。该流程将评估您当前的工作量和资产，并为您提供如何进行的建议。或者，您可以尝试工作负载模拟。 
+keywords: lifecycle planning, system refresh, technology update, hardware assessment 
+summary: 如果您已拥有现有资产，并希望进行评估以确定是否建议进行系统刷新，则可以使用 Lifecycle planning 系统刷新选项。该流程对您当前的工作负载和资产进行评估，并就如何继续向您提供建议。或者，您可以尝试工作负载模拟。 
 ---
-= 使用生命周期规划来评估技术更新
+= 使用 Lifecycle 规划评估系统刷新
 :hardbreaks:
 :allow-uri-read: 
 :icons: font
@@ -12,13 +12,13 @@ summary: 如果您已有现有资产并希望进行评估以确定是否建议�
 
 
 [role="lead"]
-如果您已有现有资产并想确定是否建议进行技术更新，则可以使用生命周期规划技术更新选项。您可以查看当前工作负载的简短评估并获得建议，或者如果您在过去 90 天内将AutoSupport日志发送给NetApp ，该服务可以提供工作负载模拟，以查看工作负载在新硬件上的表现。
+如果您已有现有资产，并希望确定是否建议进行系统更新，可以使用生命周期规划系统更新选项。您可以查看当前工作负载的简要评估并获取建议，或者如果您在过去 90 天内已将 AutoSupport 日志发送到 NetApp，该服务可以提供工作负载模拟，以查看您的工作负载在新硬件上的运行情况。
 
 * <<进行复习评估>>
 * <<在新硬件上模拟工作负载>>
 
 
-根据以下情况，系统被视为技术更新的候选对象：
+根据以下内容，系统被视为系统更新的候选者：
 
 * 技术支持合同即将到期
 * 硬件生命周期即将结束
@@ -40,22 +40,22 @@ TIP: 您可以通过生命周期规划或Digital Advisor访问此功能。
 
 .步骤
 . link:../get-started/capacity-login.html["登录NetApp Console"] 。
-. 选择*技术更新*。
+. 选择 *System refresh*。
 +
-image:tech-refresh.png["技术更新页面显示技术更新候选"]
+image:tech-refresh.png["显示系统刷新候选项的系统刷新页面"]
 
-. 查看“*技术更新候选*”选项卡，其中列出了所有可能受益于技术更新的系统。
+. 查看 *System refresh candidates* 选项卡，其中列出了可能从系统刷新中受益的所有系统。
 . 选择您想要获得评估的系统。
 . 从“操作”列中，选择“评估刷新”。
 +
-image:tech-refresh-systems.png["需要纳入技术更新的系统"]
+image:tech-refresh-systems.png["要包含在系统更新中的系统"]
 
 . 选择您想要执行评估的系统并选择*下一步*。
 . 定义要求：
 +
 .. *环境*：选择您想要的环境类型：公共云、混合云或本地。
 +
-image:tech-refresh-requirements-environments4.png["技术更新要求页面显示环境选择"]
+image:tech-refresh-requirements-environments4.png["显示环境选项的系统刷新要求页面"]
 
 .. *工作负载*：选择您想要处理的所有类型的工作负载：业务关键型应用程序、高性能分析和计算、数据湖和媒体工作流、二级存储或不太重要的工作负载。
 +
@@ -87,13 +87,13 @@ image:tech-refresh-view-recommendations2.png["查看刷新评估建议页面"]
 
 
 
-== 查看已进行的技术更新评估
+== 查看已进行的系统刷新评估
 
-您可能需要查看已经进行的技术更新评估并再次查看建议。
+您可以查看已进行的系统更新评估，并再次查看建议。
 
 .步骤
-. 从NetApp Console左侧导航中，选择 *治理* > *生命周期规划* > *技术更新*。
-. 选择“*技术更新候选人*”选项卡，其中列出了您进行过技术更新评估的所有系统。然后，从该系统行上的“操作”菜单中，选择查看该系统的评估和建议。
+. 从 NetApp Console 左侧导航中，选择*存储* > *生命周期规划* > *系统刷新*。
+. 选择 *System refresh candidates* 选项卡，其中列出了您进行系统刷新评估的所有系统。然后，从该系统行上的 Actions 菜单中，选择以查看该系统的评估和建议。
 . 在评估刷新选项页面中，选择*查看建议*。
 . 查看刷新建议。
 +
@@ -110,11 +110,11 @@ image:tech-refresh-view-recommendations2.png["查看刷新评估建议页面"]
 您可以从模拟中包含或排除特定的工作负载。如果工作负载未出现在现有工作负载列表中，您也可以添加它。
 
 .步骤
-. 从NetApp Console左侧导航中，选择 *治理* > *生命周期规划* > *技术更新*。
+. 从 NetApp Console 左侧导航中，选择*治理* > *生命周期规划* > *系统刷新*。
 +
-image:tech-refresh-list2.png["技术更新页面显示“技术更新候选”选项卡"]
+image:tech-refresh-list2.png["显示\"系统刷新候选人\"选项卡的系统刷新页面"]
 
-. 查看“*技术更新候选*”选项卡，其中列出了所有可能受益于技术更新的系统。
+. 查看 *System refresh candidates* 选项卡，其中列出了可能从系统刷新中受益的所有系统。
 . 选择您想要获得评估的系统。
 . 在“操作”列中，选择“评估刷新”。
 +
@@ -167,9 +167,9 @@ TIP: 最佳建议以“最佳”标记表示。
 
 .步骤
 . link:../get-started/capacity-login.html["登录NetApp Console"] 。
-. 选择*技术更新*。
+. 选择 *System refresh*。
 +
-image:tech-refresh-list2.png["技术更新页面显示“技术更新候选”选项卡"]
+image:tech-refresh-list2.png["显示\"系统刷新候选人\"选项卡的系统刷新页面"]
 
 . 选择系统。
 . 在“操作”列中，选择“评估刷新”。

@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: release-notes/whats-new.html 
 keywords: economic efficiency faq, bluexp, lifecycle planning frequently asked questions 
-summary: NetApp生命周期规划服务可识别当前或预测容量较低的集群，并为您提供有关数据分层或额外容量（针对AFF系统）的建议。该服务还为即将报废的系统提供技术更新建议。 
+summary: NetApp 生命周期规划服务可识别当前或预测容量较低的群集，并为您提供有关数据分层或附加容量的建议（适用于 AFF 系统）。该服务还为即将停产的系统提供系统更新建议。 
 ---
 = 生命周期规划中的新增功能
 :hardbreaks:
@@ -13,6 +13,21 @@ summary: NetApp生命周期规划服务可识别当前或预测容量较低的�
 
 [role="lead"]
 了解生命周期规划中的新内容。
+
+
+
+== 2026 年 6 月 03 日
+
+
+
+=== 生命周期规划功能名称更新
+
+以下生命周期规划功能的名称已更改：
+
+* 技术刷新功能现在被称为 *System Refresh*。了解如何 link:../use/tech-refresh.html["评估系统刷新"]。
+* 容量增加功能现在称为*存储扩展*。了解如何 link:../use/capacity-add.html["扩展存储"]。
+* 续订功能现在称为 *Support Renewals*。了解如何 link:../support/task-support-registration.html["注册以获得支持"]。
+
 
 
 

@@ -2,7 +2,7 @@
 indexpage:
   title: 生命周期规划文档
   summary: 生命周期规划可识别当前或预测容量较低的集群，并为您提供有关数据分层的建议。
-  keywords: technology refresh, tech refresh, AFF, capacity, economic efficiency,
+  keywords: technology refresh, system refresh, AFF, capacity, economic efficiency,
     bluexp, data tier, hardware end of life, lifecycle planning
   lead: 生命周期规划可识别当前或预测容量较低的集群，并为您提供有关数据分层的建议。
   tiles:
@@ -26,7 +26,7 @@ indexpage:
       url: "/use/capacity-remediate-overview.html"
     - title: 审查产能状况
       url: "/use/capacity-review-status.html"
-    - title: 添加容量
+    - title: 存储扩展
       url: "/use/capacity-add.html"
     - title: 将冷数据分层到云存储
       url: "/use/capacity-tier-data.html"
