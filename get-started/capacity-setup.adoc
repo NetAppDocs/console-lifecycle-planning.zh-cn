@@ -25,6 +25,7 @@ summary: 要使用生命周期规划，请执行几个步骤进行设置。
 
 
 
+[[create-a-console-agent-in-the-netapp-console]]
 == 在NetApp Console中创建控制台代理
 
 NetApp Console代理包含NetApp ONTAP机器的凭据。
@@ -33,6 +34,7 @@ NetApp Console代理包含NetApp ONTAP机器的凭据。
 
 
 
+[[discover-the-cluster-in-the-netapp-console]]
 == 在NetApp Console中发现集群
 
 设置的一部分涉及识别控制台内的集群名称、IP、用户名和密码。

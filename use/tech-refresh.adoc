@@ -4,7 +4,7 @@ permalink: use/tech-refresh.html
 keywords: lifecycle planning, system refresh, technology update, hardware assessment 
 summary: 如果您已拥有现有资产，并希望进行评估以确定是否建议进行系统刷新，则可以使用 Lifecycle planning 系统刷新选项。该流程对您当前的工作负载和资产进行评估，并就如何继续向您提供建议。或者，您可以尝试工作负载模拟。 
 ---
-= 使用 Lifecycle 规划评估系统刷新
+= 使用生命周期规划评估系统更新
 :hardbreaks:
 :allow-uri-read: 
 :icons: font
@@ -29,6 +29,7 @@ TIP: 您可以通过生命周期规划或Digital Advisor访问此功能。
 
 
 
+[[take-a-refresh-assessment]]
 == 进行复习评估
 
 评估包括以下步骤：
@@ -87,6 +88,7 @@ image:tech-refresh-view-recommendations2.png["查看刷新评估建议页面"]
 
 
 
+[[view-system-refresh-assessments-already-taken]]
 == 查看已进行的系统刷新评估
 
 您可以查看已进行的系统更新评估，并再次查看建议。
@@ -103,6 +105,7 @@ image:tech-refresh-view-recommendations2.png["查看刷新评估建议页面"]
 
 
 
+[[simulate-workloads-on-new-hardware]]
 == 在新硬件上模拟工作负载
 
 如果您在过去 90 天内将AutoSupport日志发送到NetApp ， NetApp可以提供模拟来查看您的工作负载在新硬件上的执行情况。
@@ -161,6 +164,7 @@ TIP: 最佳建议以“最佳”标记表示。
 
 
 
+[[add-a-workload]]
 == 添加工作负载
 
 您可以将尚未列出的工作负载添加到工作负载模拟中。

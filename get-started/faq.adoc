@@ -4,7 +4,7 @@ permalink: get-started/faq.html
 keywords: economic efficiency faq, lifecycle planning frequently asked questions 
 summary: 如果您只是想快速找到问题的答案，此常见问题解答可以为您提供帮助。 
 ---
-= 生命周期规划的常见问题
+= 生命周期规划常见问题解答
 :hardbreaks:
 :allow-uri-read: 
 :icons: font
@@ -16,6 +16,7 @@ summary: 如果您只是想快速找到问题的答案，此常见问题解答�
 
 
 
+[[access-to-lifecycle-planning]]
 == 访问生命周期规划
 
 *生命周期规划 URL 是什么？*
@@ -24,6 +25,7 @@ summary: 如果您只是想快速找到问题的答案，此常见问题解答�
 
 
 
+[[licensing]]
 == 许可
 
 *您需要许可证才能使用生命周期规划吗？*

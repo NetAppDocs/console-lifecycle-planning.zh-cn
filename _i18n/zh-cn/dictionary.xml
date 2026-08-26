@@ -46,7 +46,6 @@
   <block id="c5fbee6586294d81141f8dd158707985" category="inline-link">发现本地ONTAP集群</block>
   <block id="5e6414979b78a348e553de111c1850ab" category="paragraph">有关使用生命周期规划之前的说明，请参阅<block ref="8cab2f9c49f209aeaa6ba3d7ce4342f6" category="inline-link-rx"></block>。</block>
   <block id="b1151aae9531d2f5e85d085e8878cea6" category="summary">如果您只是想快速找到问题的答案，此常见问题解答可以为您提供帮助。</block>
-  <block id="d1b6cf622d9f2e164684fa504c5f09b1" category="doc">生命周期规划的常见问题</block>
   <block id="429594ec11020249cedf48b5e9d6180e" category="paragraph">如果您只是想快速找到有关生命周期规划问题的答案，那么此常见问题解答可以为您提供帮助。</block>
   <block id="9103a53aac4e976d2feb16caa80d499b" category="section-title">访问生命周期规划</block>
   <block id="8ee183e97ed9700b0e7e81b7bfaec173" category="paragraph">*生命周期规划 URL 是什么？*</block>
@@ -254,7 +253,6 @@
   <block id="d452d8a47d94ca7bfae59d96b15e9eae" category="paragraph">出现“容量计划状态”页面。</block>
   <block id="9f5f33b1411cb7c6db0f15c4c16a6ab2" category="list-text">查看容量规划状态页面上的状态。</block>
   <block id="b845cc5a85248312785154b5ed95b40c" category="summary">NetApp生命周期规划容量规划使用 AI 来预测数据增长以帮助规划过程。</block>
-  <block id="d2bf03a2ffe5dfe50503eb6c2dd11721" category="doc">审查并修复生命周期规划发现的容量问题</block>
   <block id="093c0f8af2423bdcda0949b5d238e667" category="paragraph">容量规划涉及识别环境中当前和预测的低容量区域。生命周期规划使用人工智能来预测数据增长以帮助规划过程。生命周期规划可识别您环境中的那些低容量区域。</block>
   <block id="54fc0ff98ae625a283e7f668931f35d4" category="paragraph">使用生命周期规划，您可以实现以下目标：</block>
   <block id="4d5929fa69ad7976fb2dcea097678a71" category="list-text"><block ref="4d5929fa69ad7976fb2dcea097678a71" category="inline-link-macro-rx"></block></block>
@@ -290,7 +288,6 @@
   <block id="7da2d43820b3b6996f9bf72d06cd62d2" category="inline-link-macro">选择不采取任何行动并设置提醒以再次检查</block>
   <block id="58a0e9ebd5e083225a07bd151e8177e1" category="list-text">*无需采取任何行动*：继续<block ref="6ab97855d646364f9472f51352902b2e" category="inline-link-macro-rx"></block>。</block>
   <block id="94cf6e6559fa725179ec329e7e833dbf" category="summary">生命周期规划根据预测的数据增长提供建议。您可以接受预测或输入您自己的预测。基于此，该服务提出满足预计容量增长且最适合资产配置的建议。其中一项建议可能是将冷数据分层到云存储以释放容量。此建议启动了与另一款产品NetApp Cloud Tiering的连接。</block>
-  <block id="d50a07b776f086b473cd6b38169cac15" category="doc">将冷数据分层到云存储并释放生命周期规划确定的存储空间</block>
   <block id="2084990ae78fc21cbd71104521d191ce" category="paragraph">生命周期规划根据预测的数据增长提供建议。您可以接受预测或输入您自己的预测。基于此，生命周期规划提出了满足预计容量增长和最适合存储资产配置的建议。其中一项建议可能是将冷数据分层到云存储以释放容量。此建议启动了与另一款产品NetApp Cloud Tiering的连接。</block>
   <block id="8e61de7a09a1a1dad60e868255297134" category="paragraph">从那里，您可以对数据进行分层并轻松返回生命周期规划以对其他系统采取行动。</block>
   <block id="6dfd2eb5249f90aef474d30566fea034" category="paragraph">云分层过程包括以下过程：</block>
@@ -467,11 +464,9 @@
   <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
   <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 菜单中显示您的电子邮件。</block>
   <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">如果您需要刷新登录凭据令牌，<block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 菜单中还有 *Update Credentials* 选项。</block>
-  <block id="61df008f4e015b91b9f0d58de0b5e47b" category="doc">通过生命周期规划进行存储扩展</block>
   <block id="97944c01bd78cba2f90fd5780d3e1118" category="paragraph">其中一项建议可能是通过向现有序列号添加磁盘架来扩展存储。</block>
   <block id="dc2090660aa2b73abd03451a55127a78" category="list-text">选择 *Storage Expansion*（以前为 Add Capacity）。</block>
   <block id="25c60b882c33c638e47906d1ff3e1d5e" category="summary">如果您已拥有现有资产，并希望进行评估以确定是否建议进行系统刷新，则可以使用 Lifecycle planning 系统刷新选项。该流程对您当前的工作负载和资产进行评估，并就如何继续向您提供建议。或者，您可以尝试工作负载模拟。</block>
-  <block id="35439d74253bf8520608ab30c3724915" category="doc">使用 Lifecycle 规划评估系统刷新</block>
   <block id="b9962ab1926df6115f05fa8356c61059" category="paragraph">如果您已有现有资产，并希望确定是否建议进行系统更新，可以使用生命周期规划系统更新选项。您可以查看当前工作负载的简要评估并获取建议，或者如果您在过去 90 天内已将 AutoSupport 日志发送到 NetApp，该服务可以提供工作负载模拟，以查看您的工作负载在新硬件上的运行情况。</block>
   <block id="e34f570cd9aecb4ff5db7a51ad9fa4b5" category="paragraph">根据以下内容，系统被视为系统更新的候选者：</block>
   <block id="e27324efea1d670edc78dd94178b090b" category="list-text">选择 *System refresh*。</block>
@@ -493,4 +488,11 @@
   <block id="32846264266c0647221942c075bdc06f" category="list-text">技术刷新功能现在称为 *System Refresh*。了解如何操作<block ref="0992661cdfbc250579dfee7583af372b" category="inline-link-rx"></block>。</block>
   <block id="e3df23ea52f04543b64192a1e358a186" category="list-text">容量增加功能现在称为*存储扩展*。了解如何<block ref="6d1deb53b91708fe3765ff162dd599c6" category="inline-link-rx"></block>。</block>
   <block id="d6d364aab071b2f59e7a2103a3f70fc3" category="list-text">续订功能现在称为*Support Renewals*。了解如何操作<block ref="80301498cb8d291152f0aa65080b783f" category="inline-link-rx"></block>。</block>
+  <block id="309a30cd1a05187653374ae2e0b6aace" category="doc">生命周期规划常见问题解答</block>
+  <block id="a7929bdeb057d0040937eace4fc80b03" category="doc">获取有关 NetApp Console 的帮助</block>
+  <block id="9537e8e053c5115a20ac242e387c22c3" category="doc">注册 NetApp Console 以获得支持</block>
+  <block id="2c4677d74d64b5411bccabc2573120fe" category="doc">通过生命周期规划扩展存储容量</block>
+  <block id="e23284296f5aadb6583374303409e8bc" category="doc">生命周期规划的容量审查和修复工作流程</block>
+  <block id="f8af3f3477e6098e54f313c0f4bbd9e7" category="doc">通过生命周期规划将冷数据分层到云存储</block>
+  <block id="fd496caf19c50a2efb13d24e0f4180fc" category="doc">使用生命周期规划评估系统更新</block>
 </blocks>

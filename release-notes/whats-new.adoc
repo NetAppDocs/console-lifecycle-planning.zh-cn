@@ -16,10 +16,12 @@ summary: NetApp 生命周期规划服务可识别当前或预测容量较低的�
 
 
 
+[[03-june-2026]]
 == 2026 年 6 月 03 日
 
 
 
+[[lifecycle-planning-feature-name-updates]]
 === 生命周期规划功能名称更新
 
 以下生命周期规划功能的名称已更改：
@@ -31,10 +33,12 @@ summary: NetApp 生命周期规划服务可识别当前或预测容量较低的�
 
 
 
+[[06-october-2025]]
 == 2025年10月6日
 
 
 
+[[bluexp-economic-efficiency-is-now-lifecycle-planning]]
 === BlueXP economic efficiency现在是生命周期规划
 
 BlueXP economic efficiency已更名为生命周期规划。
@@ -43,6 +47,7 @@ BlueXP economic efficiency已更名为生命周期规划。
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP现在是NetApp Console
 
 NetApp Console建立在增强和重组的BlueXP基础之上，可在企业级内部和云环境中集中管理NetApp存储和NetApp Data Services，提供实时洞察、更快的工作流程和简化的管理，并且高度安全且合规。
@@ -51,10 +56,12 @@ NetApp Console建立在增强和重组的BlueXP基础之上，可在企业级内
 
 
 
+[[15-may-2024]]
 == 2024年5月15日
 
 
 
+[[disabled-features]]
 === 已禁用的功能
 
 一些BlueXP economic efficiency功能已被暂时禁用：
@@ -65,10 +72,12 @@ NetApp Console建立在增强和重组的BlueXP基础之上，可在企业级内
 
 
 
+[[14-march-2024]]
 == 2024年3月14日
 
 
 
+[[technology-refresh-options]]
 === 技术更新选项
 
 如果您已有现有资产并想确定某项技术是否需要更新，则可以使用BlueXP经济效率技术更新选项。您可以查看当前工作负载的简短评估并获得建议，或者如果您在过去 90 天内将AutoSupport日志发送给NetApp ，该服务现在可以提供工作负载模拟，以查看工作负载在新硬件上的表现。
@@ -83,20 +92,24 @@ NetApp Console建立在增强和重组的BlueXP基础之上，可在企业级内
 
 
 
+[[08-november-2023]]
 == 2023年11月8日
 
 
 
+[[technology-refresh]]
 === 技术更新
 
 此版本的BlueXP economic efficiency包含一个新选项，用于评估您的资产并确定是否建议进行技术更新。  BlueXP economic efficiency包括左侧导航中的一个新的技术刷新选项、您可以评估当前工作量和资产的新页面以及向您提供建议的报告。
 
 
 
+[[02-april-2023]]
 == 2023年4月2日
 
 
 
+[[introducing-bluexp-economic-efficiency]]
 === 引入BlueXP economic efficiency
 
 新的BlueXP economic efficiency可识别当前或预测容量较低的存储资产，并为内部AFF系统提供数据分层或额外容量的建议。

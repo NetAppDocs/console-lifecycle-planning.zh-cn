@@ -4,6 +4,7 @@
 
 
 
+[[disabled-features]]
 === 已禁用的功能
 
 一些BlueXP economic efficiency功能已被暂时禁用：

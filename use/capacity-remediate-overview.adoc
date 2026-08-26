@@ -4,7 +4,7 @@ permalink: use/capacity-remediate-overview.html
 keywords: lifecycle planning remediate, lifecycle planning, capacity planning, economic efficiency,bluexp 
 summary: NetApp生命周期规划容量规划使用 AI 来预测数据增长以帮助规划过程。 
 ---
-= 审查并修复生命周期规划发现的容量问题
+= 生命周期规划的容量审查和修复工作流程
 :hardbreaks:
 :allow-uri-read: 
 :icons: font

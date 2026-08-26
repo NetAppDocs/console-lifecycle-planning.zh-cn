@@ -4,6 +4,7 @@
 
 
 
+[[technology-refresh]]
 === 技术更新
 
 此版本的BlueXP economic efficiency包含一个新选项，用于评估您的资产并确定是否建议进行技术更新。  BlueXP economic efficiency包括左侧导航中的一个新的技术刷新选项、您可以评估当前工作量和资产的新页面以及向您提供建议的报告。

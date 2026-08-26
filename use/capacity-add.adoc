@@ -4,7 +4,7 @@ permalink: use/capacity-add.html
 keywords: economic efficiency remediate, lifecycle planning, capacity planning, add capacity 
 summary: 生命周期规划根据预测的数据增长为AFF系统提供建议。您可以接受预测或输入您自己的预测。基于此，生命周期规划提出了满足容量增长预测且最适合资产配置的建议。 
 ---
-= 通过生命周期规划进行存储扩展
+= 通过生命周期规划扩展存储容量
 :hardbreaks:
 :allow-uri-read: 
 :icons: font
