@@ -268,7 +268,6 @@
   <block id="10492389e94efdebbb66f7b0cd8a1324" category="list-text">选择*保存*。</block>
   <block id="8eea62084ca7e541d918e823422bd82e" category="paragraph-title">结果</block>
   <block id="49888fcfedf40834e6baa46c3569b5b4" category="paragraph">这段时间过去后，该风险会再次出现在风险列表中。</block>
-  <block id="20245c952c33fe21dea309c4b88da6b7" category="summary">如果您的集群当前低于或预测低于 70% 容量的阈值，生命周期规划会将其识别为低容量资源并向您发出警报。</block>
   <block id="57fe405a418d0d172d01b2eb3de8379c" category="doc">审查生命周期规划中的产能状态</block>
   <block id="cf9965682d8ca2a2a8060ba94c01ace5" category="paragraph">如果您环境中的存储资产当前低于或预计低于 90% 容量的阈值，生命周期规划会将其识别为低容量资源并向您发出警报。此外，生命周期规划还提供有关是否应该分层数据的建议。</block>
   <block id="837d5e9f2c5cbcdab7649199e74aeb6f" category="paragraph">您可以查看以下类型的数据来帮助解决容量问题。</block>
@@ -495,4 +494,5 @@
   <block id="e23284296f5aadb6583374303409e8bc" category="doc">生命周期规划的容量审查和修复工作流程</block>
   <block id="f8af3f3477e6098e54f313c0f4bbd9e7" category="doc">通过生命周期规划将冷数据分层到云存储</block>
   <block id="fd496caf19c50a2efb13d24e0f4180fc" category="doc">使用生命周期规划评估系统更新</block>
+  <block id="274323025c712e3e6c79c7582e2e11fb" category="summary">如果您的集群目前低于或预计低于 70% 的容量阈值，生命周期规划会将其识别为低容量资源并提醒您。</block>
 </blocks>

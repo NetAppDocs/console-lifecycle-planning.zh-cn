@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: use/capacity-review-status.html 
 keywords: lifecycle planning remediate, lifecycle planning, capacity planning, forecast, capacity, storage, economic efficiency 
-summary: '如果您的集群当前低于或预测低于 70% 容量的阈值，生命周期规划会将其识别为低容量资源并向您发出警报。' 
+summary: '如果您的集群目前低于或预计低于 70% 的容量阈值，生命周期规划会将其识别为低容量资源并提醒您。' 
 ---
 = 审查生命周期规划中的产能状态
 :hardbreaks:
