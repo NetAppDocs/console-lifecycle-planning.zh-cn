@@ -450,19 +450,12 @@
   <block id="a1123cd59d7bd876c080c33906ae65ce" category="list-text">*服务*：选择问题关联的服务。例如，当特定于 Console 内工作流程或功能的技术支持问题时，请使用 *NetApp Console*。</block>
   <block id="987df7518e2afb50a860647c832afd13" category="list-text">*系统*：如果适用于存储，请选择 *Cloud Volumes ONTAP* 或 *On-Prem*，然后选择相关的工作环境。</block>
   <block id="8f8e8a86e5f52b6186a37bdf266c4320" category="paragraph">系统列表在 Console 组织的范围内，以及您在顶部横幅中选择的 Console 代理。</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="178fdaf97b1d1577437f11ee9d5e5229" category="paragraph">此错误可能意味着 NSS 帐户及其关联的记录公司与 NetApp Console 帐户序列号（即960xxxx）或工作环境序列号的记录公司不同。您可以使用以下选项之一寻求帮助：</block>
   <block id="e1100b46295d42ed50ba7a4630710164" category="section-title">管理您的支持案例</block>
   <block id="316508a3483178100806a9d44b49aba2" category="paragraph">您可以直接从 Console 查看和管理进行中和已解决的支持个案。您可以管理与您的 NSS 帐户和公司相关的个案。</block>
   <block id="9163e8bca6fd93c080d35ab49e3efdfa" category="list-text">在 NetApp Console 中，选择*帮助 &gt; 支持*。</block>
   <block id="2019fd19051c3ef493dbbb9ca65bab87" category="list-text">选择 *Case Management*，如果出现提示，请将您的 NSS 账户添加到 Console。</block>
   <block id="75e54e3a6fdbf43ed890669e079d7594" category="paragraph">*个案管理*页面显示与您的 Console 用户账号关联的 NSS 账号相关的未结个案。这与 *NSS 管理*页面顶端显示的 NSS 账号相同。</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text">通过选择 <block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block> 然后选择要显示的列来更改表格中显示的列。</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text">通过选择 <block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block> 并选择一个可用选项来管理现有个案：</block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 菜单中显示您的电子邮件。</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">如果您需要刷新登录凭据令牌，<block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 菜单中还有 *Update Credentials* 选项。</block>
   <block id="97944c01bd78cba2f90fd5780d3e1118" category="paragraph">其中一项建议可能是通过向现有序列号添加磁盘架来扩展存储。</block>
   <block id="dc2090660aa2b73abd03451a55127a78" category="list-text">选择 *Storage Expansion*（以前为 Add Capacity）。</block>
   <block id="25c60b882c33c638e47906d1ff3e1d5e" category="summary">如果您已拥有现有资产，并希望进行评估以确定是否建议进行系统刷新，则可以使用 Lifecycle planning 系统刷新选项。该流程对您当前的工作负载和资产进行评估，并就如何继续向您提供建议。或者，您可以尝试工作负载模拟。</block>
@@ -495,4 +488,11 @@
   <block id="f8af3f3477e6098e54f313c0f4bbd9e7" category="doc">通过生命周期规划将冷数据分层到云存储</block>
   <block id="fd496caf19c50a2efb13d24e0f4180fc" category="doc">使用生命周期规划评估系统更新</block>
   <block id="274323025c712e3e6c79c7582e2e11fb" category="summary">如果您的集群目前低于或预计低于 70% 的容量阈值，生命周期规划会将其识别为低容量资源并提醒您。</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text">通过选择 <block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block> 然后选择要显示的列来更改表格中显示的列。</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">通过选择 <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> 并选择一个可用选项来管理现有个案：</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 菜单中显示您的电子邮件。</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">如果您需要刷新登录凭据令牌，<block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 菜单中还有 *Update Credentials* 选项。</block>
 </blocks>
